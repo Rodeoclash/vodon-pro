@@ -25,7 +25,7 @@ export default function About() {
         <Text my="2">
           Want to say hi? Email me at{' '}
           <Link href="mailto:sam@richardson.co.nz" textDecoration="underline">
-            sam@vodon.gg
+            sam@richardson.co.nz
           </Link>
           .
         </Text>
