@@ -15,9 +15,9 @@ Unfortunately the build framework that powers Vodon Pro, electron-react-boilerpl
 
 </div>
 
-## Vodon Online
+## Vodon
 
-I now have a beta version of Vodon Pro which can be used online. If you're interested in trying it out, please go to: https://player.vodon.gg/
+I now run a website where you can upload a gameplay video and get comments on it: https://www.vodon.app
 
 ## Features
 
@@ -121,7 +121,7 @@ This comes down to a few reasons, they are:
 
 You can or join me and the other users on
 
-- [Email me](mailto:sam@vodon.gg)
+- [Email me](mailto:contact@vodon.app)
 - [Join our Discord](https://discord.gg/EaJdhHtZEk)
 - [Follow our Twitter](https://twitter.com/GgVodon)
 
